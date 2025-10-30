@@ -1,0 +1,72 @@
+/*--general styles--*/
+::after,
+::before,
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #24353f;
+
+  font-family: "Poppins", sans-serif;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+
+/*--variables--*/
+
+.w-fit {
+  width: fit-content;
+}
+
+/*************************/
+#home {
+  height: 75vh;
+}
+
+h1 {
+  color: #17a2b8;
+}
+
+.group {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+input {
+  background-color: transparent !important;
+  color: #fff !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #24353f inset !important;
+  -webkit-text-fill-color: #fff !important;
+
+  transition: background-color 5000s ease-in-out 0s;
+  caret-color: #fff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgb(182, 182, 182) !important;
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 0 0 transparent !important;
+}
+
+#errorMsg {
+  visibility: hidden;
+}
+
+#errorMsg2 {
+  visibility: hidden;
+}
